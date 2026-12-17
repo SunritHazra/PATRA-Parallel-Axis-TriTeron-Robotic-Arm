@@ -1033,7 +1033,7 @@ There are going to be 4 legs in total, each with two connected legs.
 
 But due to some errors, I went back in the timeline and then restarted from the part where I had just imported the leg into the assembly. After that, I created new components and duplicated the Leg 4 times in one way and 4 more times mirrored. But due to some chaos, I deleted them and instead imported the design as bodies, not components, and copied them like that.
 
-I started with the assembly of the front two legs of the Z axis, and used joints to position them into the correct place. And for the angles, I followed the exact angles of Rowan's design provided in the design. For one, it felt like I had to learn 3d kinematics algebra. I was actually quite excited for this, but I had a better idea, for the time being.
+I started with the assembly of the front two legs of the Z axis, and used joints to position them into the correct place. And for the angles, I followed the exact angles of Rowan's design provided in the design initially. For one, it felt like I had to learn 3D kinematics algebra. I was actually quite excited for this, but I had a better idea for the time being.
 
 The plan was to import Rowan's design's legs into the model only to get the angles and align components in place, not to actually use the model.
 
@@ -1054,6 +1054,8 @@ Then I mirrored them.
 I was not completely sure about the X and Y legs, but the front two Z axis legs were mostly done. Here's how it looked:
 
 <img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/710049cc-3663-446c-ba62-2b513a17f71d" />
+
+Though I imported Rowan's leg design, it was only for angular reference for a tripteron. Then I had to manually alter the dimensions and positions of the legs on a resting posture for the tripteron. Initially I followed the dimensions as closely as possible, but then I lowered the back legs and altered the legs. The legs look quite similar to Rowan's design, but technically the legs are a hybrid of Rudmin's and Rowan's tripteron legs, where the overall approach I used is original.
 
 Here are the lapses of today's session: [PATRA-LPS-3-D23](https://lapse.hackclub.com/timelapse/vCOvL9YC8t7R)
 
@@ -6784,13 +6786,13 @@ Workspace
 
 <img width="871" height="538" alt="image" src="https://github.com/user-attachments/assets/becb3c72-d9d9-4806-8844-fc8d2012173c" />
 
-Since a new leg mount was being modeled, I added clearance to prevent rubbing the X and Y legs with their respective mounts.
+Since a new leg mount was being modeled, I added clearance to prevent rubbing between the X and Y legs and their respective mounts.
 
 <img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/445f31f9-e55e-45c0-9e5a-543e38523448" />
 
-Next, I added 0.2 mm clearance to the bearing hub diameters on the legs using Vector.
+Next, I requested Vector to add 0.2 mm clearance to the bearing hub diameters on the legs. But due to some issues, it was not possible. So, I had to manually add the clearance later on.
 
-I asked Vector to validate my design and propose better ones by redesigning the tripteron with the same mount size by altering the tool head and the leg lengths.
+I asked Vector to validate my design and propose better ones by redesigning the tripteron with the same mount size by altering the tool head and the leg lengths. Note that Vector's designs were not included as part of PATRA, and are just externally stored. Vector generated two more designs, and I did not include them in PATRA nor I am looking forward to manufacture it, although those designs had more reach.
 
 Here's the timelapse of today's session: [PATRA-LPS-82-D102](https://lapse.hackclub.com/timelapse/2GpTUFbC3s_z)
 
