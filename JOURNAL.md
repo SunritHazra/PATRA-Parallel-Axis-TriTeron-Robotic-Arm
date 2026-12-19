@@ -72,7 +72,7 @@ I learned the foundational concepts needed to make this project. Here's what I c
 * How can I make my robotic arm modular
 * A little about the LC40 family
 
-**Total time spent: 6h 00m**
+**Total time spent: 5h 00m**
 
 ---
 
@@ -94,7 +94,7 @@ The most frustrating part of this phase was the overwhelming number of choices. 
 
 I honestly did not understand most of the things I am working on. I spent a lot of time studying new things about linear robotics
 
-**Total time spent: 5h 00m**
+**Total time spent: 4h 00m**
 
 ---
 
@@ -120,7 +120,7 @@ After roughly half an hour of assembly, this was the result:
 
 Then came the cost check. Shipping from JLCMC alone was over $200 even on the cheapest option, before customs. At 35–50% customs on top, this approach was clearly unworkable for the budget. Deleted the cart, noted the lesson: source locally wherever possible.
 
-Dropping the 1 metre rail brought its own constraints. With 500 mm usable travel, the TriTeron needed to be scaled up to preserve the arm's proportions — and that scaling introduced two problems. First, the robot looked disproportionate. Second, the available travel was now borderline inadequate for the scaled frame.
+Dropping the 1-metre rail brought its own constraints. With 500 mm usable travel, the TriTeron needed to be scaled up to preserve the arm's proportions — and that scaling introduced two problems. First, the robot looked disproportionate. Second, the available travel was now borderline inadequate for the scaled frame.
 
 <img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/19ec1236-b435-48a9-bfb8-c7fb5c37ef8a" />
 
@@ -136,7 +136,7 @@ After more hours of iteration:
 
 For a rough picture of how I did the CAD throughout today, [here](https://drive.google.com/file/d/17hyzQvfrPkSDDIoYjY-ttWvvfYUGDrAG/view?usp=sharing) is a timelapse-like video, exploiting the Fusion Timeline. Fusion being parametric saved a lot of time here.
 
-**Total time spent: 8h 10m**
+**Total time spent: 6h 10m**
 
 ---
 
@@ -174,7 +174,7 @@ This is how the thing looks from the left side:
 
 About the pitch, no pitch response yet. So I waited on that before making any major structural decisions on the build.
 
-**Total time spent: 5h 50m**
+**Total time spent: 4h 50m**
 
 ---
 
@@ -224,7 +224,7 @@ I also did targeted research on the Indian market for the three main structural 
 
 The BOM from today was used directly as the basis for the re-pitch on 30th April.
    
-**Total time spent: 4h 55m**
+**Total time spent: 3h 55m**
 
 ---
 
@@ -232,7 +232,7 @@ The BOM from today was used directly as the basis for the re-pitch on 30th April
 
 I [re-pitched](https://hackclub.slack.com/archives/C0AQG3VPQDD/p1777518863427759?thread_ts=1775931663.812209&cid=C0AQG3VPQDD) PATRA in the Forge channel. 
 
-The project description stayed mostly the same; the significant change was the BOM. Having my budget capped at $700, which was before, $1000, I used Excel to list all the things and then refined the whole thing multiple times using GPT-5. Rail length was fixed at 600 mm usable travel. About 40 minutes of additional research went into tightening the component list and price estimates.
+The project description stayed mostly the same; the significant change was the BOM. Having my budget capped at $700, which was before, $1000, I used Excel to list all the things and then refined the whole thing multiple times using GPT-5. Rail length was fixed at 600 mm of usable travel. About 40 minutes of additional research went into tightening the component list and price estimates.
 
 <img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/d54c1631-461d-43ca-88dc-c4519b394e03" />
 
@@ -359,7 +359,7 @@ Removing ball screws from the BOM brought the running total down to approximatel
 
 One sourcing gap: HTD 5M belts don't appear to be stocked by any Indian e-commerce site I found. IndiaMart has listings, but they require direct vendor contact. Will need to follow up on that.
 
-**Total time spent: 4h 55m**
+**Total time spent: 4h 00m**
 
 ---
 
@@ -409,7 +409,7 @@ Okay, now this is the BOM for the Foundation Structure, for now:
 
 I will continue with this for the next day and start modelling again.
 
-**Total time spent: 3h 55m**
+**Total time spent: 2h 50m**
 
 ---
 
@@ -454,7 +454,7 @@ Some important points to be noted:
 * The Good motor choice is based on [NEMA23 PR57HS76](https://robu.in/product/nema23-pr57hs76-2804-05-18-9kg-cm-stepper-motor-d-type-shaft).
 * The Great motor choice is based on [NEMA23 PR57HS112](https://robu.in/product/pro-range-nema23-pr57hs112-3004-03-30-61-kg-cm-hybrid-bipolar-stepper-motor-round-type-shaft).
 
-**Total time spent: 3h 30m**
+**Total time spent: 2h 30m**
 
 ---
 
@@ -484,7 +484,7 @@ I then dived into a little foreseeing the future. I know that CNC machining is r
 
 I then made the hard decision to choose only 3D printing for all the parts of my project. I would either print in my future printer, or I would choose MJF or SLA printing from local sources if possible.
 
-**Total time spent: 3h 50m**
+**Total time spent: 2h 30m**
 
 ---
 
@@ -506,7 +506,7 @@ I then started finding the model of a NEMA 23 motor that matches the length of 7
 
 <img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/7ebeb4bd-72df-41c9-9a42-41edee29db31" />
 
-**Total time spent: 3h 35m**
+**Total time spent: 3h 00m**
 
 ---
 
@@ -560,7 +560,7 @@ Thus, I redrew the sketch and brought it lower, and things improved a bit.
 
 It still overlaps. I guess this is all for today; tomorrow I will continue this.
 
-**Total time spent: 4h 30m**
+**Total time spent: 3h 30m**
 
 ---
 
@@ -610,7 +610,7 @@ I updated the BOM with the necessary changes.
 
 But after I imported the components in Fusion, I noticed that the diameters are too small for the belt, which meant that the belt could either brush against the linear guides, lower face of the 4040 extrusion, or even worse, that is both. The pitch diameter of the HTD 5M pulley increases with tooth count, so I kept increasing the tooth count to raise the belt path vertically.
 
-So, I kept experimenting with higher and higher teeth count pulleys and idlers, until I was tired.
+So, I kept experimenting with higher and higher tooth-count pulleys and idlers, until I was tired.
 
 <img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/b769cea5-9b0b-4c1e-9a57-bbd19f94de39" />
 
@@ -620,7 +620,7 @@ The next logical thing was to try something else. So I did. I looked for the bel
 
 I immediately added it to the BOM and imported the model into Fusion, only to realise that it was completely useless to import the belt into Fusion. The belt geometry is better controlled parametrically through pulley pitch diameter and center distance rather than solid modelling the flexible body.
 
-**Total time spent: 5h 05m**
+**Total time spent: 4h 30m**
 
 ---
 
@@ -665,7 +665,7 @@ I made all the necessary changes to my BOM.
 
 <img width="2558" height="177" alt="image" src="https://github.com/user-attachments/assets/3b9d02b1-f401-42bd-8245-92cd46964f41" />
 
-**Total time spent: 4h 10m**
+**Total time spent: 3h 10m**
 
 ---
 
@@ -691,7 +691,7 @@ Next, I moved to the Linear Block Carriage system that was supposed to be the ba
 
 Then I surfed the internet to find a belt clamp for an HTD 5M 15 mmm width belt. I found [this](https://www.traceparts.com/en/product/madler-gmbh-fixing-plate-for-timing-belts-made-from-aluminium-profile-htd5m-for-belt-width-15-mm?CatalogPath=MADLER%3AMADLER_NEU.3.3&Product=90-14112023-038068&PartNumber=17339900) from TraceParts, and then I imported it.
 
-**Total time spent: 0h 55m**
+**Total time spent: 1h 15m**
 
 ---
 
@@ -890,7 +890,7 @@ The next step was to add a GT5 belt lock so that the system can drive the Z axis
 
 I thought that it was okay, and I imported it into Fusion only to realise that it was too small for the GT5 belt profile (as if shrunk), and that time was over for today's session.
 
-**Total time spent: 3h 55m**
+**Total time spent: 3h 30m**
 
 ---
 
@@ -924,7 +924,7 @@ Then it was time to fix the X and Y belt locks, because they were still HTD 5M c
 
 I then fixed the ceiling of the part above to make sure it tightly clamps the belt in place. With this, the clamping system for both the X and Y tensioning systems was fixed. Now it was time for the Z axis tensioning system that will sit in the middle of the two Z linear blocks.
 
-For that, I duplicated the clamp, then positioned it to perfectly align with the belt path of the Z axis tensioning system. But during that, I found some weird problems with the faces of the belt clamp. So, I had to fix it by making it a solid body extrusion, then using the 8 teeth to cut out the shape of the GT5 tooth. It produced a cleaner and more accurate customized clamping belt that is more reliable. Then I replaced the old messy GT5 clamp with the new clamp for both the X and Y axis, while keeping the part with the mounting screw hubs almost untouched.
+For that, I duplicated the clamp, then positioned it to perfectly align with the belt path of the Z axis tensioning system. But during that, I found some weird problems with the faces of the belt clamp. So, I had to fix it by making it a solid body extrusion, then using the 8 teeth to cut out the shape of the GT5 tooth. It produced a cleaner and more accurate customized clamping belt that is more reliable. Then I replaced the old messy GT5 clamp with the new clamp for both the X and Y axes, while keeping the part with the mounting screw hubs almost untouched.
 
 Next part was about to model the part that actually connects the floating belt clamp to the two Z linear blocks. This step was not very strict in terms of design, so I made it look as good as possible. For that, I added little fins on either side of the linear block ends. I copied the design to the X and Y linear blocks as well.
 
@@ -1017,7 +1017,7 @@ The leg was complete. It was then time to integrate that into the assembly. So, 
 
 Here are the lapses of today's session: [PATRA-LPS-2-D22-1](https://lapse.hackclub.com/timelapse/DfNLfUEVeITT) and [PATRA-LPS-2-D22-2](https://lapse.hackclub.com/timelapse/8V5IIaFo7r2J) (the third lapse showed error and was deleted)
 
-**Total time spent: 3h 50m**
+**Total time spent: 3h 00m**
 
 ---
 
