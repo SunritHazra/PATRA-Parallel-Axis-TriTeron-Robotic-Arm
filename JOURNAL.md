@@ -942,7 +942,7 @@ But when I paused my lapse and then came back, I forgot to resume it. I had made
 
 Here's the lapse of today's session: [PATRA-LPS-1-D21](https://lapse.hackclub.com/timelapse/LMIzn1To8zm3)
 
-**Total time spent: 5h 55m**
+**Total time spent: 5h 30m**
 
 ---
 
@@ -1280,7 +1280,7 @@ At last, this is how the triteron looks:
 
 Here's the lapse of today's session: [PATRA-LPS-8-D28](https://lapse.hackclub.com/timelapse/AqGtmyhMh9QV)
 
-**Total time spent: 1h 00m**
+**Total time spent: 0h 30m**
 
 ---
 
@@ -3893,7 +3893,7 @@ But it was not all bad, as I learned that 3 mm was too tight for an M3 screw, pr
 
 Here's the lapse of today's session: [PATRA-LPS-46-D66](https://lapse.hackclub.com/timelapse/r_Kl-JPTx5vg)
 
-**Total time spent: 4h 00m**
+**Total time spent: 3h 30m**
 
 ---
 
@@ -3951,7 +3951,7 @@ And, well, this is getting really expensive. I really need to optimize in the ne
 
 Here's the lapse of today's session: [PATRA-LPS-47-D67](https://lapse.hackclub.com/timelapse/FNw_Cs9I_1ax)
 
-**Total time spent: 3h 20m**
+**Total time spent: 2h 20m**
 
 ---
 
@@ -8098,7 +8098,7 @@ This is the updated BOM, by the way:
 
 Here's the timelapse of today's session: [PATRA-LPS-95-D115](https://lapse.hackclub.com/timelapse/IDIXN17Ku4p4)
 
-**Total time spent: 4h 00m**
+**Total time spent: 3h 30m**
 
 ---
 
