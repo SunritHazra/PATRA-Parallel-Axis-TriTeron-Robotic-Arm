@@ -1120,9 +1120,9 @@ The sketch was for creating a body that intersects with the extended midpoint of
 
 I had some problems with positioning the sketch correctly. At times it was 1.5 mm off, and the sketch between the lower leg and the linear block didn't line up. But while fixing that, my time was over.
 
-Here are the lapses of today's session: [PATRA-LPS-5-D25-1](https://lapse.hackclub.com/timelapse/XQaZ_Rl9L285) and [PATRA-LPS-5-D25-2](https://lapse.hackclub.com/timelapse/zi7MiJX0X9Cf)
+Here are the lapses of today's session: [PATRA-LPS-5-D25](https://lapse.hackclub.com/timelapse/XQaZ_Rl9L285)
 
-**Total time spent: 3h 20m**
+**Total time spent: 1h 20m**
 
 ---
 
@@ -1242,7 +1242,7 @@ With that done, I was testing the movement of the tripteron, or more appropriate
 
 Here's the lapse of today's session: [PATRA-LPS-7-D27](https://lapse.hackclub.com/timelapse/srgx05NYIPdJ)
 
-**Total time spent: 1h 00m**
+**Total time spent: 1h 05m**
 
 ---
 
@@ -1280,7 +1280,7 @@ At last, this is how the triteron looks:
 
 Here's the lapse of today's session: [PATRA-LPS-8-D28](https://lapse.hackclub.com/timelapse/AqGtmyhMh9QV)
 
-**Total time spent: 0h 45m**
+**Total time spent: 1h 00m**
 
 ---
 
@@ -1313,7 +1313,7 @@ Here's how I did it:
 
 [PATRA-LPS-9-D29](https://lapse.hackclub.com/timelapse/ltNZ51iqS6UI)
 
-**Total time spent: 2h 10m**
+**Total time spent: 2h 000m**
 
 ---
 
@@ -1350,7 +1350,7 @@ After fixing it, this is how it looked.
 
 [PATRA-LPS-10-D30](https://lapse.hackclub.com/timelapse/_aOokRs_SLGK)
 
-**Total time spent: 1h 10m**
+**Total time spent: 1h 05m**
 
 ---
 
@@ -1393,7 +1393,7 @@ Here's the lapse of today's session: [PATRA-LPS-11-D31](https://lapse.hackclub.c
 
 After that, I assembled them into a set after exporting them and importing them into Fusion. For the washer, I created a sketch in Fusion and extruded it. I also carved out geometry in the Z axis mount.
 
-**Total time spent: 4h 20m**
+**Total time spent: 4h 00m**
 
 ---
 
@@ -1460,7 +1460,7 @@ Yes, it was a perfect fit, and the fastening system was completed. But before I 
 
 Here's the lapse of today's session: [PATRA-LPS-12-D32](https://lapse.hackclub.com/timelapse/0scjCOx6vKE7)
 
-**Total time spent: 3h 30m**
+**Total time spent: 3h 20m**
 
 ---
 
@@ -1492,7 +1492,7 @@ I can now copy this new logic to the other mounted joints (including the tool he
 
 Here's the lapse of today's session: [PATRA-LPS-13-D33](https://lapse.hackclub.com/timelapse/1AzmvcisTlWN)
 
-**Total time spent: 1h 50m**
+**Total time spent: 1h 05m**
 
 ---
 
@@ -1566,7 +1566,7 @@ But, anyways, here's what the tripteron looks like now:
 
 Here's the lapse of today's session: [PATRA-LPS-14-D34](https://lapse.hackclub.com/timelapse/nWiG3ZvdcpSs)
 
-**Total time spent: 4h 20m**
+**Total time spent: 2h 50m**
 
 ---
 
@@ -1597,7 +1597,7 @@ Here's what I ended up with:
 
 Here's the lapse of today's session: [PATRA-LPS-15-D35](https://lapse.hackclub.com/timelapse/kdLlRkzxfTa4)
 
-**Total time spent: 3h 25m**
+**Total time spent: 3h 20m**
 
 ---
 
@@ -1615,7 +1615,7 @@ Once that was fixed, I dived into the arm. But before I could model, I had to im
 - Next I searched up and found [this](https://milvus.io/ai-quick-reference/what-is-a-robotic-arm-and-how-does-it-function) and briefly read it.
 	<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e0ee3393-9906-4adb-9f42-d196eadcc129" />
 	
-- I searched on Google how to make the first axis of a robotic arm, but didn't find any guide.
+- I searched on Google for how to make the first axis of a robotic arm, but didn't find any guide.
 
 Just then I suddenly remembered that I already had the model of Meca500 sitting in my Fusion library. I thought of studying it in 3D space to understand it better. That's when the concept of harmonic drives appeared before me, which was really fascinating. I watched a YouTube tutorial for a minute and kind of understood what I had to do.
 
@@ -1625,7 +1625,7 @@ But after the problem was fixed, today's session was over.
 
 Here's the lapse of today's session: [PATRA-LPS-16-D36](https://lapse.hackclub.com/timelapse/1kYZRIteUWKL)
 
-**Total time spent: 1h 25m**
+**Total time spent: 1h 00m**
 
 ---
 
@@ -1659,7 +1659,7 @@ Day #21
 
 Here are the lapses of today's session: [PATRA-LPS-17-D37-1](https://lapse.hackclub.com/timelapse/zAi2jDNiKqpI) and [PATRA-LPS-17-D37-2](https://lapse.hackclub.com/timelapse/Pgd6fTYl6KDr)
 
-**Total time spent: 3h 15m**
+**Total time spent: 3h 00m**
 
 ---
 
@@ -1789,7 +1789,7 @@ By the end of the day, this is how the design looks:
 
 Here's the lapse of today's session: [PATRA-LPS-22-D42](https://lapse.hackclub.com/timelapse/DzR0y5DWGWK2)
 
-**Total time spent: 5h 30m**
+**Total time spent: 5h 20m**
 
 ---
 
@@ -1817,7 +1817,7 @@ Next, I also found the closed-loop Stepper Servo models from Traceparts:
 
 Here's the lapse of today's session: [PATRA-LPS-23-D43](https://lapse.hackclub.com/timelapse/bNyyjAI7nMCC)
 
-**Total time spent: 3h 10m**
+**Total time spent: 3h 05m**
 
 ---
 
@@ -1909,7 +1909,7 @@ I then asked Google AI about my design. It said that the fact that the motor sha
 
 Here's the lapse of today's session: [PATRA-LPS-24-D44](https://lapse.hackclub.com/timelapse/VxiPyruOoxIk)
 
-**Total time spent: 7h 20m**
+**Total time spent: 7h 15m**
 
 ---
 
@@ -1943,7 +1943,7 @@ This session achieved something very little, but was not less hard worked than m
 
 Here's the lapse of today's session: [PATRA-LPS-25-D45](https://lapse.hackclub.com/timelapse/3knULGqZZzTa)
 
-**Total time spent: 4h 35m**
+**Total time spent: 4h 30m**
 
 ---
 
@@ -2029,7 +2029,7 @@ I also read about the differences between belt-driven and pinion-driven linear a
 
 Here's the lapse of today's session: [PATRA-LPS-26-D46](https://lapse.hackclub.com/timelapse/grXv6KJjtiJW)
 
-**Total time spent: 5h 15m**
+**Total time spent: 5h 05m**
 
 ---
 
@@ -2084,7 +2084,7 @@ First impressions after doing the copying: the pulley is way too big. So, I used
 
 Here's the lapse of today's session: [PATRA-LPS-27-D47](https://lapse.hackclub.com/timelapse/FEMEhu7VLqJm)
 
-**Total time spent: 4h 30m**
+**Total time spent: 4h 45m**
 
 ---
 
@@ -2125,7 +2125,7 @@ After copying the new extrusion and deleting the old one, I modeled a new compon
 
 Here's the lapse of today's session: [PATRA-LPS-28-D48](https://lapse.hackclub.com/timelapse/zMbr23rqtxQw)
 
-**Total time spent: 5h 20m**
+**Total time spent: 5h 15m**
 
 ---
 
@@ -2365,7 +2365,7 @@ It failed after all that, and I don't even know why. A thunderclap indeed for my
 
 Here's the lapse of today's session: [PATRA-LPS-31-D51](https://lapse.hackclub.com/timelapse/jGC2hN65Zw76)
 
-**Total time spent: 7h 40m**
+**Total time spent: 7h 30m**
 
 ---
 
@@ -2403,7 +2403,7 @@ After I mirrored the X axis tensioning system to Y, I had completed modelling mo
 
 Here's the lapse of today's session: [PATRA-LPS-32-D52](https://lapse.hackclub.com/timelapse/8NUdodbSSm-M)
 
-**Total time spent: 4h 25m**
+**Total time spent: 4h 20m**
 
 ---
 
@@ -2606,7 +2606,7 @@ Due to the problems that I had faced yesterday, I decided to completely get rid 
 
 	<img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/2beab45a-5ae4-40f1-93b1-8c2bbd84cc5b" />
 
-- I added a 1.3 mm equal chamfer on the edges as I was going to use countersunk screws, for the long side.
+- I added a 1.3 mm chamfer on the edges as I was going to use countersunk screws, for the long side.
 
 	<img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/781f5b87-72d5-4452-90dc-c94b29a5d2b9" />
 
