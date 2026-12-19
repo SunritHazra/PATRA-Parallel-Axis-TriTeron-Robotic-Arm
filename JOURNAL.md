@@ -4594,9 +4594,6 @@ Not caring about the acceptance rate, which is similar to some Ivy League school
 
 So, I decided to do it myself instead on 17th September, 2026. I wrote the full thing, the introduction, the consensus view that I agree with, and the budget.
 
-> [!Important]
-> All of this took me over 3 hours in total, if I exclude the time I spent convincing AI that the application sounded too "AI". I think it is not wrong to add the time I spent typing, and since this is completely about my project, I am adding this time to the time spent today.
-
 Today is just two days prior to my exam, and I decided to almost complete the Bill of Materials as I needed a proper budget for the Emergent Ventures application. I made several changes to the existing BOM.
 
 I classified my project into three distinct phases:
@@ -4818,7 +4815,7 @@ Final BOM:
 
 Here's the lapse of today's session: [PATRA-LPS-58-D78](https://lapse.hackclub.com/timelapse/J5WCGaXc-DjG)
 
-**Total time spent: 7h 50m**
+**Total time spent: 6h 00m**
 
 ---
 
