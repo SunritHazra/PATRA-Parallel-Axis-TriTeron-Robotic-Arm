@@ -1313,7 +1313,7 @@ Here's how I did it:
 
 [PATRA-LPS-9-D29](https://lapse.hackclub.com/timelapse/ltNZ51iqS6UI)
 
-**Total time spent: 2h 000m**
+**Total time spent: 2h 00m**
 
 ---
 
